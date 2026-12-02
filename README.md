@@ -23,3 +23,7 @@ Module managed by [DNX Solutions](https://github.com/DNXLabs).
 
 ## License
 Apache 2 Licensed. See [LICENSE](https://github.com/DNXLabs/terraform-aws-static-app/blob/master/LICENSE) for full details.
+
+### Response headers on ordered cache behaviors
+
+Each `dynamic_ordered_cache_behavior` entry accepts an optional `response_headers_policy_id`. When omitted, the behavior keeps its existing response headers configuration. Default behavior policies continue to use `default_cache_behavior_response_headers_id`.
